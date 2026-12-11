@@ -5,6 +5,8 @@ Tres minijuegos clásicos desarrollados en **C++** utilizando la librería multi
 ## Juegos incluidos
 
 * **Solitario:** Juego de cartas clásico con mazo completo, detección de movimientos y tablero interactivo.
+  <img width="1186" height="960" alt="image" src="https://github.com/user-attachments/assets/b46a3200-c4aa-457a-8cf2-e5aaef4ca271" />
+
 * **Mini Golf:** Juego de puntería y física básica con obstáculos de agua, arena y bloques.
 * **Brick Breaker:** Arcade clásico de romper ladrillos con rebote de pelota y distintos niveles/bloques.
 
