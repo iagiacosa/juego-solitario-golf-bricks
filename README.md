@@ -9,6 +9,7 @@ Tres minijuegos clásicos desarrollados en **C++** utilizando la librería multi
 
 * **Mini Golf:** Juego de puntería y física básica con obstáculos de agua, arena y bloques.
 * **Brick Breaker:** Arcade clásico de romper ladrillos con rebote de pelota y distintos niveles/bloques.
+<img width="598" height="893" alt="image" src="https://github.com/user-attachments/assets/dec1c1a2-7c63-4d17-89d0-eef05e844ff9" />
 
 ## Cómo jugar (Windows - sin instalar nada)
 
